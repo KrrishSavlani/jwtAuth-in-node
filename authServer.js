@@ -5,7 +5,7 @@ const app = express();
 
 import jwt from 'jsonwebtoken';
 
-const secretKey = '03d41ef89b18c8094e6887e068324cfb98617eb49e6198a3f277f4f9152e25efe2a0c2f28a10a3c7cbd8228cab5523482d07aef2f6503aeee4a3dffc6cf1203d';
+const secretKey = process.env.JWT_SECRET_KEY;
 
 import dotenv from 'dotenv'
 dotenv.config()
